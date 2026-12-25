@@ -3,323 +3,418 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Stabily là thiết bị đeo hỗ trợ ổn định chuyển động tay cho người mắc Parkinson thông qua cơ chế bù trừ dao động ngược pha."
-    />
-    <title>Stabily | Wearable Tremor Stabilization</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <title data-i18n="meta.home.title">STABILY | Thiết bị đeo hỗ trợ ổn định run tay</title>
+    <meta name="description" data-i18n-content="meta.home.desc" content="STABILY là thiết bị đeo đang được phát triển nhằm hỗ trợ giảm run tay không chủ ý cho người mắc Parkinson và run vô căn, đồng thời giữ chuyển động chủ động trong sinh hoạt hằng ngày." />
+    <link rel="canonical" href="https://stabily.io.vn/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="STABILY" />
+    <meta property="og:url" content="https://stabily.io.vn/" />
+    <meta property="og:title" content="STABILY | Stabilizing Lives, Empowering Independence." />
+    <meta property="og:description" content="Thiết bị đeo đang được phát triển nhằm hỗ trợ giảm run tay không chủ ý, giữ chuyển động chủ động." />
+    <meta property="og:image" content="https://stabily.io.vn/assets/branding/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f4f4f2" />
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="icon" href="./assets/branding/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/branding/apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="preload" href="./assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/products/stabily-duo.webp" as="image" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <header class="site-header" data-elevated="false">
-      <a class="brand" href="index.html" aria-label="Stabily home">
-        <img src="logo.png" alt="Stabily" style="height: 40px; width: auto; display: block;">
-        <span>Stabily</span>
-      </a>
+    <a class="skip" href="#top" data-i18n="skip">Đến nội dung chính</a>
 
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav class="site-nav" id="site-nav" aria-label="Điều hướng chính">
-        <a href="#problem">Vấn đề</a>
-        <a href="#solution">Giải pháp</a>
-        <a href="#process">Quy trình</a>
-        <a href="#hardware">Công nghệ</a>
-        <a href="#market">Thị trường</a>
-        <a href="#founders">Founder</a>
-        <a class="nav-buy" href="./buy.html">Mua sản phẩm</a>
-      </nav>
+    <header class="site-header">
+      <div class="nav-pill">
+        <a class="brand" href="./index.html" aria-label="STABILY">
+          <img src="./assets/branding/logo.webp" alt="" width="44" height="44" />
+          <span>Stabily</span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Điều hướng chính" data-i18n-aria-label="nav.label">
+          <a href="#problem" data-i18n="nav.problem">Vấn đề</a>
+          <a href="#solution" data-i18n="nav.solution">Giải pháp</a>
+          <a href="#technology" data-i18n="nav.technology">Công nghệ</a>
+          <a href="#validation" data-i18n="nav.validation">Thử nghiệm</a>
+          <a href="#recognition" data-i18n="nav.recognition">Thành tựu</a>
+          <a href="#team" data-i18n="nav.team">Đội ngũ</a>
+          <a class="nav-cta" href="./buy.html">Early Access</a>
+        </nav>
+        <div class="lang" role="group" aria-label="Ngôn ngữ" data-i18n-aria-label="lang.label">
+          <button type="button" data-lang="vi" aria-pressed="true" aria-label="Tiếng Việt">VI</button>
+          <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Mở hoặc đóng menu" data-i18n-aria-label="nav.toggle">
+          <span></span><span></span>
+        </button>
+      </div>
     </header>
 
     <main id="top">
+      <!-- HERO -->
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-product" aria-hidden="true">
-          <img
-            class="hero-ring hero-ring-front"
-            src="stabily-front.png"
-            alt=""
-          />
-          <img
-            class="hero-ring hero-ring-inside"
-            src="stabily-inside.png"
-            alt=""
-          />
-        </div>
-
-        <div class="hero-copy reveal">
+        <div class="hero-copy">
           <p class="eyebrow">Wearable Tremor Stabilization</p>
-          <h1 id="hero-title">STABILY</h1>
-          <p class="hero-subtitle">
-            Thiết bị đeo ổn định chuyển động tay cho người mắc Parkinson, giúp giảm run
-            không chủ ý nhưng vẫn giữ nguyên chuyển động chủ động.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#solution">Khám phá giải pháp</a>
-            <a class="button button-ghost" href="#process">Xem quy trình</a>
+          <h1 id="hero-title" class="wordmark">STABILY</h1>
+          <p class="slogan">Stabilizing Lives, Empowering Independence.</p>
+          <p class="lead" data-i18n="hero.lead">Thiết bị đeo được phát triển nhằm hỗ trợ giảm run tay không chủ ý, đồng thời duy trì khả năng thực hiện các chuyển động chủ động trong sinh hoạt hằng ngày.</p>
+          <div class="actions">
+            <a class="btn btn-dark" href="#solution" data-i18n="hero.cta1">Khám phá giải pháp</a>
+            <a class="btn btn-line" href="#video" data-i18n="hero.cta2">Xem thử nghiệm</a>
           </div>
         </div>
-
-        <div class="hero-meta reveal" aria-label="Điểm nổi bật">
-          <span>Không xâm lấn</span>
-          <span>Thời gian thực</span>
-          <span>Cá nhân hóa</span>
+        <div class="hero-visual">
+          <img class="float" src="./assets/products/stabily-duo.webp" width="1280" height="1320" fetchpriority="high" alt="Hai thiết bị STABILY màu trắng, dây xám: một chiếc hiển thị mặt trước, một chiếc hiển thị mặt sau" data-i18n-alt="alt.duo" />
         </div>
+        <ul class="hero-traits">
+          <li data-i18n="trait.1">Không xâm lấn</li>
+          <li data-i18n="trait.2">Thời gian thực</li>
+          <li data-i18n="trait.3">Cá nhân hóa</li>
+        </ul>
       </section>
 
-      <section class="problem-section section-pad" id="problem" aria-labelledby="problem-title">
-        <div class="section-kicker">Problem</div>
-        <div class="problem-grid">
-          <div class="reveal">
-            <h2 id="problem-title">Run tay không chỉ là triệu chứng, mà là rào cản trong sinh hoạt hằng ngày.</h2>
+      <!-- 01 PROBLEM -->
+      <section class="sec problem" id="problem" aria-labelledby="problem-title">
+        <p class="cap"><b>01</b><span data-i18n="nav.problem">Vấn đề</span></p>
+        <h2 id="problem-title" class="reveal" data-i18n="problem.title">Run tay không chỉ là triệu chứng, mà còn là <em>rào cản đối với sự độc lập.</em></h2>
+        <div class="figures">
+          <div class="fig fig-xl reveal">
+            <p class="num" data-i18n="problem.n1">11,7 <small>triệu+</small></p>
+            <p data-i18n="problem.t1">người trên thế giới mắc bệnh Parkinson.</p>
           </div>
-          <div class="problem-copy reveal">
-            <p>
-              Người bệnh Parkinson và người gặp rối loạn run có thể mất tự tin trong những
-              thao tác tưởng như rất nhỏ: viết một dòng chữ, cầm ly nước, dùng muỗng, hoặc
-              thao tác trên điện thoại.
-            </p>
-            <p>
-              Các giải pháp hiện có thường chỉ theo dõi dữ liệu, hỗ trợ một tác vụ riêng lẻ,
-              hoặc can thiệp sâu. Stabily chọn hướng khác: một hệ ổn định vật lý chủ động,
-              nhỏ gọn và có thể đeo mỗi ngày.
-            </p>
+          <div class="fig reveal">
+            <p class="num" data-i18n="problem.n2">67,6 <small>nghìn</small></p>
+            <p data-i18n="problem.t2">ca mắc mới mỗi năm tại Đông Nam Á.</p>
+          </div>
+          <div class="fig reveal">
+            <p class="num" data-i18n="problem.n3">&gt;100 <small>triệu</small></p>
+            <p data-i18n="problem.t3">người trên thế giới mắc run vô căn (Essential Tremor).</p>
           </div>
         </div>
+        <p class="source"><span data-i18n="source">Nguồn số liệu Parkinson:</span>
+          <a href="https://doi.org/10.3389/fnagi.2024.1498756" target="_blank" rel="noopener">Luo et al., 2025 (GBD 2021)</a> ·
+          <a href="https://doi.org/10.1186/s12889-025-23492-8" target="_blank" rel="noopener">BMC Public Health, 2025 (GBD 2021)</a>
+        </p>
 
-        <div class="activity-strip reveal" aria-label="Hoạt động bị ảnh hưởng">
-          <span>Cầm nắm</span>
-          <span>Viết</span>
-          <span>Ăn uống</span>
-          <span>Dùng thiết bị điện tử</span>
-        </div>
-      </section>
-
-      <section class="solution-section section-pad" id="solution" aria-labelledby="solution-title">
-        <div class="section-kicker">Solution</div>
-        <div class="solution-layout">
-          <div class="solution-copy reveal">
-            <h2 id="solution-title">Giảm run nhưng vẫn giữ nguyên chuyển động chủ ý.</h2>
-            <p>
-              Stabily đo chuyển động cổ tay, phân tích tín hiệu run theo thời gian thực và
-              kích hoạt một dao động cơ học ngược pha để làm suy giảm biên độ rung tổng thể.
-            </p>
-            <p>
-              Thiết bị không can thiệp vào hệ thần kinh hay cơ bắp. Nó hoạt động như một hệ
-              ổn định vật lý đeo trên cổ tay, hỗ trợ người dùng kiểm soát tay tốt hơn trong
-              những thời điểm cần độ chính xác.
-            </p>
-          </div>
-
-          <div class="product-stage reveal">
-            <img src="stabily-front.png" alt="Thiết bị đeo Stabily mặt ngoài" />
-            <div class="callout callout-top">Cá nhân hóa</div>
-            <div class="callout callout-side">Tinh chỉnh thuật toán</div>
+        <div class="acts">
+          <figure class="acts-photo reveal">
+            <img src="./assets/testing/drawing-2.webp" width="765" height="429" loading="lazy" alt="Bàn tay người tham gia đang vẽ đường xoắn ốc trên phiếu kiểm tra" data-i18n-alt="alt.hand" />
+          </figure>
+          <div>
+            <h3 data-i18n="acts.title">Những việc nhỏ nhất trở nên khó nhất</h3>
+            <ul class="act-list">
+              <li class="act"><span data-i18n="acts.3">Cầm nắm đồ vật</span></li>
+              <li class="act"><span data-i18n="acts.2">Viết và ký tên</span></li>
+              <li class="act"><span data-i18n="acts.1">Ăn uống</span></li>
+              <li class="act"><span data-i18n="acts.4">Sử dụng thiết bị điện tử</span></li>
+            </ul>
           </div>
         </div>
       </section>
 
-      <section class="wave-section section-pad" aria-labelledby="wave-title">
-        <div class="wave-copy reveal">
-          <div class="section-kicker">Anti-phase principle</div>
-          <h2 id="wave-title">Cùng biên độ, ngược pha, triệt tiêu dao động.</h2>
-          <p>
-            Khi phát hiện run bệnh lý, bộ xử lý ước lượng tần số, biên độ, pha và hướng
-            chuyển động. Từ đó motor tạo ra tín hiệu phản hồi lệch pha 180 độ so với dao
-            động ban đầu.
-          </p>
+      <!-- 02 SOLUTION -->
+      <section class="sec solution" id="solution" aria-labelledby="solution-title">
+        <div class="split-head">
+          <div>
+            <p class="cap"><b>02</b><span data-i18n="nav.solution">Giải pháp</span></p>
+            <h2 id="solution-title" class="reveal" data-i18n="solution.title">Hỗ trợ giảm run, <em>giữ trọn chuyển động chủ ý.</em></h2>
+          </div>
+          <p class="body reveal" data-i18n="solution.body">STABILY là thiết bị đeo cổ tay hoạt động như một hệ ổn định vật lý chủ động. Thiết bị không can thiệp vào hệ thần kinh hay cơ bắp, mà tạo dao động cơ học để bù lại chuyển động run theo thời gian thực.</p>
         </div>
 
-        <div class="wave-panel reveal" aria-label="Minh họa dao động ngược pha">
-          <svg viewBox="0 0 760 320" role="img" aria-labelledby="wave-svg-title wave-svg-desc">
-            <title id="wave-svg-title">Minh họa dao động ngược pha</title>
-            <desc id="wave-svg-desc">
-              Một đường thể hiện rung tay và một đường thể hiện dao động bù ngược pha.
-            </desc>
-            <path class="grid-line" d="M60 160H700" />
-            <path
-              class="wave wave-tremor"
-              d="M60 160 C95 70, 130 70, 165 160 S235 250, 270 160 S340 70, 375 160 S445 250, 480 160 S550 70, 585 160 S655 250, 700 160"
-            />
-            <path
-              class="wave wave-counter"
-              d="M60 160 C95 250, 130 250, 165 160 S235 70, 270 160 S340 250, 375 160 S445 70, 480 160 S550 250, 585 160 S655 70, 700 160"
-            />
-            <circle class="pulse-dot" cx="165" cy="160" r="8" />
-            <circle class="pulse-dot pulse-dot-alt" cx="375" cy="160" r="8" />
+        <div class="stage">
+          <div class="stage-glow" aria-hidden="true"></div>
+          <img class="stage-img float" src="./assets/products/stabily-front.webp" width="704" height="801" loading="lazy" alt="Mặt trước thiết bị STABILY với màn hình tròn hiển thị trạng thái ACTIVE" data-i18n-alt="alt.front" />
+          <svg class="stage-lines" viewBox="0 0 1200 640" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M330 160H432M300 440H420M900 130H800M905 320H806M880 510H770" />
           </svg>
-          <div class="wave-legend">
-            <span><i class="legend-red"></i>Run tay</span>
-            <span><i class="legend-purple"></i>Dao động bù</span>
+          <ul class="bubbles">
+            <li class="b1" data-i18n="bubble.1">Nhận diện thời gian thực</li>
+            <li class="b2" data-i18n="bubble.2">Ổn định chủ động</li>
+            <li class="b3" data-i18n="bubble.3">Điều khiển thích ứng</li>
+            <li class="b4" data-i18n="bubble.4">Thiết kế không xâm lấn</li>
+            <li class="b5" data-i18n="bubble.5">Hỗ trợ cá nhân hóa</li>
+          </ul>
+        </div>
+        <p class="note stage-note" data-i18n="stage.note">Điều khiển thích ứng và hỗ trợ cá nhân hóa đang trong quá trình phát triển.</p>
+
+        <div class="inside">
+          <div class="inside-copy">
+            <h3 class="h-lg reveal" data-i18n="inside.title">Cấu trúc nhiều lớp trong một thân máy nhỏ gọn.</h3>
+            <ol class="layers">
+              <li><b data-i18n="inside.1t">Vỏ và nút điều khiển</b><span data-i18n="inside.1d">Nút lớn đặt ở bốn góc, dễ tìm bằng xúc giác.</span></li>
+              <li><b data-i18n="inside.2t">Màn hình tròn</b><span data-i18n="inside.2d">Hiển thị trạng thái, chế độ và mức pin.</span></li>
+              <li><b data-i18n="inside.3t">Khối xử lý</b><span data-i18n="inside.3d">Đọc tín hiệu chuyển động và tính phản hồi.</span></li>
+              <li><b data-i18n="inside.4t">Nguồn và cơ cấu truyền động</b><span data-i18n="inside.4d">Tạo dao động cơ học truyền tới cổ tay.</span></li>
+              <li><b data-i18n="inside.5t">Khung và mặt đế</b><span data-i18n="inside.5d">Giữ thiết bị áp sát cổ tay khi vận động.</span></li>
+            </ol>
+            <p class="note" data-i18n="inside.note">Hình ảnh thiết kế của sản phẩm. Thiết bị dùng trong thử nghiệm là prototype và có thể khác về hình thức.</p>
           </div>
+          <img class="inside-img" src="./assets/products/stabily-exploded.webp" width="624" height="1301" loading="lazy" alt="Hình tách lớp thiết bị STABILY: vỏ, màn hình, mạch xử lý, pin, cơ cấu truyền động và mặt đế" data-i18n-alt="alt.exploded" />
         </div>
       </section>
 
-      <section class="process-section section-pad" id="process" aria-labelledby="process-title">
-        <div class="section-kicker">Process</div>
-        <h2 id="process-title" class="center-title reveal">Quy trình hoạt động gồm 4 bước chính.</h2>
+      <!-- 03 TECHNOLOGY -->
+      <section class="sec dark tech" id="technology" aria-labelledby="tech-title">
+        <p class="cap"><b>03</b><span data-i18n="nav.technology">Công nghệ</span></p>
+        <h2 id="tech-title" class="reveal" data-i18n="tech.title">Bù dao động run <em>bằng một dao động ngược pha.</em></h2>
 
-        <div class="process-grid">
-          <article class="process-card process-green reveal">
-            <span>01</span>
-            <h3>Thu thập dữ liệu</h3>
-            <p>
-              Cụm cảm biến chuyển động đa trục ghi nhận liên tục chuyển động cổ tay theo
-              nhiều phương khác nhau.
-            </p>
-          </article>
-
-          <article class="process-card process-blue reveal">
-            <span>02</span>
-            <h3>Phân tích tín hiệu</h3>
-            <p>
-              Dữ liệu được lọc nhiễu và phân tích phổ tần để phân biệt chuyển động chủ ý với
-              rung bệnh lý có tính lặp lại.
-            </p>
-          </article>
-
-          <article class="process-card process-red reveal">
-            <span>03</span>
-            <h3>Tính toán phản hồi</h3>
-            <p>
-              Hệ thống xác định biên độ, tần số, pha và hướng dao động để tính mức can thiệp
-              phù hợp.
-            </p>
-          </article>
-
-          <article class="process-card process-purple reveal">
-            <span>04</span>
-            <h3>Tạo dao động ngược pha</h3>
-            <p>
-              Cơ cấu truyền động tạo phản hồi cơ học đối nghịch với rung ban đầu, giảm biên
-              độ rung tổng thể.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="hardware-section section-pad" id="hardware" aria-labelledby="hardware-title">
-        <div class="hardware-copy reveal">
-          <div class="section-kicker">Technology</div>
-          <h2 id="hardware-title">Bên trong Stabily là một hệ phần cứng nhỏ gọn.</h2>
-          <p>
-            Prototype kết hợp vi điều khiển, cảm biến IMU, mạch điều khiển motor, nguồn pin
-            lithium và kết nối không dây để tạo thành một vòng phản hồi liên tục.
-          </p>
-          <div class="hardware-tags" aria-label="Thành phần hệ thống">
-            <span>ESP32</span>
-            <span>MPU6050</span>
-            <span>Motor rung</span>
-            <span>Bluetooth</span>
-          </div>
-        </div>
-
-        <figure class="circuit-frame reveal">
-          <img src="stabily-circuit.png" alt="Sơ đồ kỹ thuật bo mạch Stabily" />
-          <figcaption>Sơ đồ nguyên lý kết nối cảm biến, bộ xử lý và cơ cấu truyền động.</figcaption>
+        <figure class="wave">
+          <svg viewBox="0 0 1200 300" role="img" aria-label="Minh họa: tín hiệu run, tín hiệu bù ngược pha và chuyển động còn lại" data-i18n-aria-label="alt.wave" preserveAspectRatio="none">
+            <path class="w-axis" d="M0 95H1200M0 235H1200" />
+            <path class="w-comp" /><path class="w-trem" /><path class="w-res" />
+          </svg>
+          <figcaption>
+            <span class="k k1" data-i18n="wave.1">Tín hiệu run</span>
+            <span class="k k2" data-i18n="wave.2">Tín hiệu bù</span>
+            <span class="k k3" data-i18n="wave.3">Chuyển động còn lại</span>
+            <span class="k-note" data-i18n="wave.note">Minh họa nguyên lý, không phải dữ liệu đo.</span>
+          </figcaption>
         </figure>
+
+        <ol class="steps">
+          <li class="reveal"><b>01</b><h3 data-i18n="step.1t">Nhận biết</h3><p data-i18n="step.1d">Cảm biến chuyển động thu thập và phân tích tín hiệu chuyển động của cổ tay.</p></li>
+          <li class="reveal"><b>02</b><h3 data-i18n="step.2t">Phân tích</h3><p data-i18n="step.2d">Hệ thống xử lý tín hiệu và thuật toán nhận diện đặc điểm của chuyển động run, hướng tới phân biệt chuyển động không chủ ý và chuyển động chủ động.</p></li>
+          <li class="reveal"><b>03</b><h3 data-i18n="step.3t">Ổn định</h3><p data-i18n="step.3d">Cơ cấu truyền động tạo phản ứng bù dao động vật lý nhằm hỗ trợ ổn định chuyển động.</p></li>
+        </ol>
+
+        <div class="status">
+          <div>
+            <h3 data-i18n="status.nowT">Đã có trên prototype</h3>
+            <ul>
+              <li data-i18n="status.now1">Thu tín hiệu chuyển động ngay tại cổ tay</li>
+              <li data-i18n="status.now2">Phát hiện dao động run qua phân tích tần số</li>
+              <li data-i18n="status.now3">Kích hoạt cơ cấu rung khi nhận diện run</li>
+              <li data-i18n="status.now4">Hiển thị trạng thái trên màn hình thiết bị</li>
+            </ul>
+          </div>
+          <div class="next">
+            <h3 data-i18n="status.nextT">Đang nghiên cứu, phát triển</h3>
+            <ul>
+              <li data-i18n="status.next1">Mô hình TinyML chạy trên thiết bị để phân biệt run và chuyển động chủ ý</li>
+              <li data-i18n="status.next2">Điều khiển thích ứng theo đặc điểm run của từng người</li>
+              <li data-i18n="status.next3">Kết nối thiết bị với ứng dụng STABILY</li>
+            </ul>
+          </div>
+        </div>
       </section>
 
-      <section class="fit-section section-pad" aria-labelledby="fit-title">
-        <div class="fit-product reveal">
-          <img src="stabily-inside.png" alt="Mặt trong thiết bị đeo Stabily" />
-          <div class="dimension dimension-height">55-65mm</div>
-          <div class="dimension dimension-width">~80mm</div>
+      <!-- 04 VALIDATION -->
+      <section class="sec validation" id="validation" aria-labelledby="val-title">
+        <p class="cap"><b>04</b><span data-i18n="nav.validation">Thử nghiệm</span></p>
+        <h2 id="val-title" class="reveal" data-i18n="val.title">Không chỉ là ý tưởng. <em>Đã được thử nghiệm thực tế.</em></h2>
+
+        <div class="crst">
+          <div class="crst-copy">
+            <h3 class="h-lg" data-i18n="crst.title">Bài vẽ CRST: cùng một bài, trước và trong khi đeo</h3>
+            <p class="body" data-i18n="crst.body">Người tham gia vẽ đường xoắn ốc và đường thẳng theo mẫu CRST. Đây là bản quét phiếu thực tế, nét vẽ được giữ nguyên.</p>
+            <p class="hint" data-i18n="zoom.hint">Chọn vào hình để phóng to.</p>
+          </div>
+          <figure class="paper">
+            <button class="zoom" type="button"><img src="./assets/testing/crst-before.webp" width="960" height="1003" loading="lazy" alt="Phiếu vẽ CRST trước khi dùng thiết bị, nét vẽ rung và lệch đường" data-i18n-alt="alt.crst1" /></button>
+            <figcaption data-i18n="crst.before">Trước khi dùng</figcaption>
+          </figure>
+          <figure class="paper">
+            <button class="zoom" type="button"><img src="./assets/testing/crst-with-stabily.webp" width="960" height="1003" loading="lazy" alt="Phiếu vẽ CRST khi đeo STABILY, nét vẽ ít rung hơn" data-i18n-alt="alt.crst2" /></button>
+            <figcaption data-i18n="crst.with">Khi đeo STABILY</figcaption>
+          </figure>
         </div>
-        <div class="fit-copy reveal">
-          <div class="section-kicker">Wearable design</div>
-          <h2 id="fit-title">Thiết kế dạng vòng đeo tay khép kín.</h2>
-          <ul class="fit-list">
-            <li>Ôm sát cổ tay để tăng hiệu quả truyền dao động cơ học.</li>
-            <li>Kích thước tối ưu cho người trưởng thành.</li>
-            <li>Nhỏ gọn, thẩm mỹ và dễ sử dụng hằng ngày.</li>
+
+        <div class="signal dark-panel">
+          <h3 class="h-lg" data-i18n="signal.title">Tín hiệu run trước và sau khi dùng thiết bị</h3>
+          <div class="charts">
+            <figure><button class="zoom" type="button"><img src="./assets/testing/signal-before.webp" width="797" height="387" loading="lazy" alt="Biểu đồ gia tốc theo thời gian trước khi dùng thiết bị" data-i18n-alt="alt.sig1" /></button><figcaption data-i18n="signal.before">Trước</figcaption></figure>
+            <figure><button class="zoom" type="button"><img src="./assets/testing/signal-after.webp" width="796" height="389" loading="lazy" alt="Biểu đồ gia tốc theo thời gian sau khi dùng thiết bị" data-i18n-alt="alt.sig2" /></button><figcaption data-i18n="signal.after">Sau</figcaption></figure>
+          </div>
+          <dl class="metrics">
+            <div class="m-main"><dd data-i18n="signal.n1">~47%</dd><dt data-i18n="signal.t1">giảm biên độ RMS</dt></div>
+            <div><dd data-i18n="signal.n2">45–50%</dd><dt data-i18n="signal.t2">giảm biên độ đỉnh–đỉnh (peak-to-peak)</dt></div>
+            <div><dd data-i18n="signal.n3">40–55%</dd><dt data-i18n="signal.t3">giảm sai lệch không gian khi vẽ</dt></div>
+            <div><dd data-i18n="signal.n4">5,5–6,2 Hz</dd><dt data-i18n="signal.t4">tần số run ghi nhận</dt></div>
+          </dl>
+          <p class="caveat" data-i18n="signal.note"><strong>Kết quả thử nghiệm prototype sơ bộ.</strong> Các số liệu này không phải hiệu quả điều trị và chưa được xác nhận trên toàn bộ bệnh nhân.</p>
+        </div>
+
+        <div class="users">
+          <h3 class="h-lg" data-i18n="users.title">15 người đã trải nghiệm và phản hồi</h3>
+          <div class="users-grid">
+            <p class="u u-big"><b data-i18n="users.n1">93,3%</b><span data-i18n="users.t1">sẵn sàng tiếp tục sử dụng (14/15 người)</span></p>
+            <p class="u"><b data-i18n="users.n2">4,53<small>/5</small></b><span data-i18n="users.t2">cảm nhận về khả năng hỗ trợ giảm run</span></p>
+            <p class="u"><b data-i18n="users.n3">4,22<small>/5</small></b><span data-i18n="users.t3">điểm trải nghiệm trung bình</span></p>
+          </div>
+        </div>
+
+        <div class="gallery-wrap">
+          <h3 class="h-lg" data-i18n="gallery.title">Hình ảnh từ các buổi thử nghiệm</h3>
+          <div class="gallery">
+            <button class="zoom g1" type="button"><img src="./assets/testing/drawing-1.webp" width="765" height="429" loading="lazy" alt="Người tham gia đeo STABILY khi thực hiện bài vẽ" data-i18n-alt="alt.g1" /></button>
+            <button class="zoom g2" type="button"><img src="./assets/testing/session-1.webp" width="466" height="274" loading="lazy" alt="Đội ngũ STABILY cùng người tham gia tại nhà, khuôn mặt người tham gia đã được che" data-i18n-alt="alt.g2" /></button>
+            <button class="zoom g3" type="button"><img src="./assets/testing/session-4.webp" width="490" height="262" loading="lazy" alt="Đội ngũ hướng dẫn và ghi nhận kết quả tại nơi làm việc của người tham gia" data-i18n-alt="alt.g3" /></button>
+            <button class="zoom g4" type="button"><img src="./assets/testing/drawing-4.webp" width="765" height="429" loading="lazy" alt="Bàn tay đeo STABILY đang vẽ trên phiếu CRST" data-i18n-alt="alt.g4" /></button>
+            <button class="zoom g5" type="button"><img src="./assets/testing/session-2.webp" width="490" height="274" loading="lazy" alt="Buổi thử nghiệm ngoài trời với phiếu vẽ đã hoàn thành" data-i18n-alt="alt.g5" /></button>
+            <button class="zoom g6" type="button"><img src="./assets/testing/session-3.webp" width="466" height="262" loading="lazy" alt="Người tham gia và đội ngũ cầm phiếu kết quả" data-i18n-alt="alt.g6" /></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIDEO -->
+      <section class="dark video-sec" id="video" aria-labelledby="video-title">
+        <h2 id="video-title" class="reveal" data-i18n="video.title">Quan sát STABILY <em>trong thử nghiệm thực tế.</em></h2>
+        <div class="player">
+          <video controls playsinline preload="metadata" width="1024" height="576" poster="./assets/videos/stabily-testing-poster.webp" src="./assets/videos/stabily-testing.mp4" aria-label="Video thử nghiệm STABILY" data-i18n-aria-label="video.label"></video>
+          <button class="play" type="button" aria-label="Phát video" data-i18n-aria-label="video.play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.500v13l11-6.500z" /></svg></button>
+        </div>
+        <p class="note" data-i18n="video.note">Video ghi lại trải nghiệm của một người tham gia với prototype, có phụ đề tiếng Anh. Kết quả có thể khác nhau ở mỗi người.</p>
+      </section>
+
+      <!-- 05 PARTNERSHIP -->
+      <section class="sec partner" id="partners" aria-labelledby="partner-title">
+        <div class="partner-copy">
+          <p class="cap"><b>05</b><span data-i18n="partner.cap">Hợp tác</span></p>
+          <h2 id="partner-title" class="reveal" data-i18n="partner.title">Phát triển cùng <em>các đối tác y tế.</em></h2>
+          <div class="partner-id">
+            <h3 data-i18n="partner.name">Phòng khám Đa khoa Hoàng Long</h3>
+            <p data-i18n="partner.meta">Công ty TNHH Phòng khám Hoàng Long, Ninh Bình. Biên bản ghi nhớ ngày 19/08/2026.</p>
+          </div>
+          <ul class="plain">
+            <li data-i18n="partner.1">Hỗ trợ tư vấn trong phạm vi chuyên môn của đơn vị</li>
+            <li data-i18n="partner.2">Góp ý về tính ứng dụng, nhu cầu người dùng và định hướng sản phẩm</li>
+            <li data-i18n="partner.3">Hỗ trợ kết nối chuyên gia hoặc đối tượng phù hợp khi có điều kiện</li>
+          </ul>
+          <p class="note" data-i18n="partner.note">Biên bản thể hiện thiện chí hợp tác, không phải hợp đồng thương mại hay chứng nhận hiệu quả của thiết bị. Thông tin cá nhân, chữ ký và con dấu đã được che.</p>
+        </div>
+        <div class="docs">
+          <button class="zoom" type="button"><img src="./assets/partnerships/mou-hoang-long-1.webp" width="1053" height="1392" loading="lazy" alt="Trang đầu biên bản ghi nhớ giữa Nhóm Dự án STABILY và Phòng khám Hoàng Long, đã che thông tin cá nhân" data-i18n-alt="alt.mou1" /></button>
+          <button class="zoom" type="button"><img src="./assets/partnerships/mou-hoang-long-2.webp" width="973" height="1309" loading="lazy" alt="Trang cuối biên bản ghi nhớ, đã che chữ ký và con dấu" data-i18n-alt="alt.mou2" /></button>
+        </div>
+      </section>
+
+      <!-- 06 MARKET -->
+      <section class="sec market" id="market" aria-labelledby="market-title">
+        <p class="cap"><b>06</b><span data-i18n="market.cap">Nhu cầu thị trường</span></p>
+        <h2 id="market-title" class="reveal" data-i18n="market.title">Sự quan tâm đến từ <em>người bệnh và gia đình.</em></h2>
+        <dl class="mk">
+          <div class="mk-a"><dd>150</dd><dt data-i18n="market.1">người đăng ký danh sách chờ</dt></div>
+          <div class="mk-b"><dd>136</dd><dt data-i18n="market.2">khảo sát hoàn thành</dt></div>
+          <div><dd data-i18n="market.n3">90,7%</dd><dt data-i18n="market.3">tỷ lệ hoàn thành khảo sát</dt></div>
+          <div><dd data-i18n="market.n4">4,2<small>/5</small></dd><dt data-i18n="market.4">điểm ý định mua trung bình</dt></div>
+          <div><dd>83</dd><dt data-i18n="market.5">người tình nguyện thử nghiệm beta</dt></div>
+        </dl>
+        <p class="note" data-i18n="market.note">Số liệu khảo sát của đội ngũ STABILY. Danh sách chờ và ý định mua không phải là doanh số bán hàng.</p>
+      </section>
+
+      <!-- 07 CONNECTED CARE -->
+      <section class="sec care" id="care" aria-labelledby="care-title">
+        <div class="care-visual">
+          <img src="./assets/app/stabily-app-demo.webp" width="1090" height="775" loading="lazy" alt="Ba màn hình giao diện demo của ứng dụng STABILY: trang chính, lịch sử và thiết bị" data-i18n-alt="alt.app" />
+          <p class="note" data-i18n="care.demo">Giao diện demo với dữ liệu minh họa. Ứng dụng chưa kết nối hoàn chỉnh với thiết bị.</p>
+        </div>
+        <div class="care-copy">
+          <p class="cap"><b>07</b><span data-i18n="care.cap">Hệ sinh thái chăm sóc</span></p>
+          <h2 id="care-title" class="reveal" data-i18n="care.title">Một hệ sinh thái <em>kết nối việc chăm sóc.</em></h2>
+          <p class="tag" data-i18n="care.tag">Đang phát triển</p>
+          <dl class="roles">
+            <div><dt data-i18n="care.1t">Người sử dụng</dt><dd data-i18n="care.1d">Theo dõi tiến trình hằng ngày và chủ động trong sinh hoạt.</dd></div>
+            <div><dt data-i18n="care.2t">Người chăm sóc</dt><dd data-i18n="care.2d">Nắm tình trạng của người thân và nhận thông báo cần thiết.</dd></div>
+            <div><dt data-i18n="care.3t">Bác sĩ và chuyên gia y tế</dt><dd data-i18n="care.3d">Có thêm dữ liệu khách quan để tham khảo khi thăm khám.</dd></div>
+            <div><dt data-i18n="care.4t">Cơ sở y tế</dt><dd data-i18n="care.4d">Hỗ trợ kiểm chứng và theo dõi từ xa trong phục hồi chức năng.</dd></div>
+          </dl>
+          <p class="note" data-i18n="care.note">Các tính năng trên thuộc lộ trình phát triển (Planned Features), chưa có trên prototype hiện tại.</p>
+        </div>
+      </section>
+
+      <!-- 08 RECOGNITION -->
+      <section class="sec awards" id="recognition" aria-labelledby="awards-title">
+        <div class="split-head">
+          <div>
+            <p class="cap"><b>08</b><span data-i18n="nav.recognition">Thành tựu</span></p>
+            <h2 id="awards-title" class="reveal" data-i18n="awards.title">Những dấu ấn trên hành trình <em>đổi mới sáng tạo.</em></h2>
+          </div>
+          <div class="rail-nav">
+            <button type="button" data-rail="-1" aria-label="Xem thành tựu trước" data-i18n-aria-label="rail.prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button>
+            <button type="button" data-rail="1" aria-label="Xem thành tựu tiếp theo" data-i18n-aria-label="rail.next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button>
+          </div>
+        </div>
+        <ul class="rail" tabindex="0" aria-label="Thư viện thành tựu" data-i18n-aria-label="rail.label">
+          <li><button class="zoom" type="button"><img src="./assets/awards/apec-innovation-2026.webp" width="888" height="592" loading="lazy" alt="Đội STABILY nhận giải Nhì APEC Innovation 2026" data-i18n-alt="aw.2a" /></button><b data-i18n="aw.2">Giải Nhì</b><span>APEC Innovation 2026</span></li>
+          <li><button class="zoom" type="button"><img src="./assets/awards/vsic-2026.webp" width="864" height="800" loading="lazy" alt="Đội STABILY nhận giải Nhất VSIC 2026 khu vực phía Nam" data-i18n-alt="aw.1a" /></button><b data-i18n="aw.1">Giải Nhất</b><span>VSIC 2026 (South Site)</span></li>
+          <li><button class="zoom" type="button"><img src="./assets/awards/innostar-2026.webp" width="1024" height="666" loading="lazy" alt="Đội STABILY nhận giải Ba InnoStar 2026" data-i18n-alt="aw.3a" /></button><b data-i18n="aw.3">Giải Ba</b><span>InnoStar 2026</span></li>
+          <li><button class="zoom" type="button"><img src="./assets/awards/singapore-investment-call.webp" width="864" height="648" loading="lazy" alt="Đoàn tham gia Singapore Investment Call chụp ảnh tại SMU" data-i18n-alt="aw.7a" /></button><b data-i18n="aw.7">Chương trình tham gia</b><span>Singapore Investment Call</span></li>
+          <li><button class="zoom" type="button"><img src="./assets/awards/startup-challenge-2026.webp" width="564" height="473" loading="lazy" alt="Đội STABILY trên sân khấu Startup Challenge 2026" data-i18n-alt="aw.4a" /></button><b data-i18n="aw.3">Giải Ba</b><span>Startup Challenge 2026</span></li>
+          <li><button class="zoom" type="button"><img src="./assets/awards/startup-program-2026.webp" width="615" height="615" loading="lazy" alt="Ảnh công bố giải Quý quân Startup Program 2026 dành cho STABILY" data-i18n-alt="aw.5a" /></button><b data-i18n="aw.3">Giải Ba</b><span>Startup Program 2026</span></li>
+          <li><button class="zoom" type="button"><img src="./assets/awards/hitc-innostar-2026.webp" width="559" height="715" loading="lazy" alt="Bằng khen giải Ba HITC InnoStar 2026" data-i18n-alt="aw.6a" /></button><b data-i18n="aw.3">Giải Ba</b><span>HITC InnoStar 2026</span></li>
+        </ul>
+      </section>
+
+      <!-- 09 TEAM -->
+      <section class="sec team" id="team" aria-labelledby="team-title">
+        <p class="cap"><b>09</b><span data-i18n="nav.team">Đội ngũ</span></p>
+        <h2 id="team-title" class="reveal" data-i18n="team.title">Kỹ thuật, y khoa và kinh doanh <em>trong cùng một đội.</em></h2>
+        <div class="team-row lead-row">
+          <h3 data-i18n="team.g1">Sáng lập và điều hành</h3>
+          <ul><li><img src="./assets/team/hoang-thanh-giang.webp" width="500" height="500" loading="lazy" alt="" /><b>Hoàng Thanh Giảng</b><span>Founder &amp; CEO</span></li></ul>
+        </div>
+        <div class="team-row">
+          <h3 data-i18n="team.g2">Đội ngũ nòng cốt</h3>
+          <ul>
+            <li><img src="./assets/team/huynh-cong-minh.webp" width="500" height="500" loading="lazy" alt="" /><b>Huỳnh Công Minh</b><span>Technical Lead</span></li>
+            <li><img src="./assets/team/huynh-phuoc-dai.webp" width="500" height="500" loading="lazy" alt="" /><b>Huynh Phuoc Dai</b><span>Medical Lead</span></li>
+            <li><img src="./assets/team/vuong-ngoc-nhu-quynh.webp" width="500" height="500" loading="lazy" alt="" /><b>Vuong Ngoc Nhu Quynh</b><span>Marketing Lead</span></li>
+          </ul>
+        </div>
+        <div class="team-row">
+          <h3 data-i18n="team.g3">Cố vấn</h3>
+          <ul>
+            <li><img src="./assets/team/nguyen-truong-thinh.webp" width="500" height="500" loading="lazy" alt="" /><b>Prof. Dr. Nguyen Truong Thinh</b><span>Technology Advisor</span></li>
+            <li><img src="./assets/team/to-phuoc-hai.webp" width="500" height="500" loading="lazy" alt="" /><b>Specialist Level II Doctor To Phuoc Hai</b><span>Medical Advisor</span></li>
+            <li><img src="./assets/team/tu-van-anh.webp" width="500" height="500" loading="lazy" alt="" /><b>MSc. Tu Van Anh</b><span>Business Advisor</span></li>
           </ul>
         </div>
       </section>
 
-      <section class="market-section section-pad" id="market" aria-labelledby="market-title">
-        <div class="section-kicker">Market</div>
-        <div class="market-layout">
-          <div class="reveal">
-            <h2 id="market-title">Dành cho người cần kiểm soát run trong đời sống thực.</h2>
-          </div>
-          <div class="market-columns">
-            <article class="market-column reveal">
-              <span>Primary</span>
-              <h3>Người mắc Parkinson nhẹ đến trung bình</h3>
-              <p>Độ tuổi 50-75, cần duy trì khả năng sinh hoạt độc lập và tự tin hơn.</p>
-            </article>
-            <article class="market-column reveal">
-              <span>Secondary buyer</span>
-              <h3>Con cái hoặc người chăm sóc</h3>
-              <p>Sẵn sàng chi trả cho sức khỏe người thân nhưng cần thấy hiệu quả rõ ràng.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="founder-section section-pad" id="founders" aria-labelledby="founders-title">
-        <div class="section-kicker">Founding team</div>
-        <div class="founder-heading reveal">
-          <h2 id="founders-title">Đội ngũ đứng sau Stabily.</h2>
-          <p>
-            Stabily được phát triển bởi một nhóm đa lĩnh vực, kết hợp chiến lược sản phẩm,
-            marketing, tài chính và kỹ thuật để biến ý tưởng ổn định chuyển động tay thành
-            prototype có khả năng thử nghiệm thực tế.
-          </p>
-        </div>
-
-        <div class="founder-grid">
-          <article class="founder-card reveal">
-            <img src="hoang-thanh-giang.png" alt="Hoàng Thanh Giảng" />
-            <span>Founder & CEO</span>
-            <h3>Hoàng Thanh Giảng</h3>
-            <p>Định hướng chiến lược, phát triển sản phẩm và định vị Stabily từ ý tưởng đến prototype.</p>
-          </article>
-
-          <article class="founder-card reveal">
-            <img src="bui-nguyen-phuong-thuy.png" alt="Bùi Nguyễn Phương Thùy" />
-            <span>Marketing Lead</span>
-            <h3>Bùi Nguyễn Phương Thùy</h3>
-            <p>Phụ trách chiến lược marketing, storytelling, branding và user acquisition.</p>
-          </article>
-
-          <article class="founder-card reveal">
-            <img src="le-nguyen-hoang-viet.png" alt="Lê Nguyễn Hoàng Việt" />
-            <span>Finance Lead</span>
-            <h3>Lê Nguyễn Hoàng Việt</h3>
-            <p>Quản lý tài chính, mô hình doanh thu, cấu trúc chi phí và chiến lược gọi vốn.</p>
-          </article>
-
-          <article class="founder-card reveal">
-            <img src="huynh-cong-minh.png" alt="Huỳnh Công Minh" />
-            <span>Tech Lead</span>
-            <h3>Huỳnh Công Minh</h3>
-            <p>Phát triển công nghệ, phần cứng, xử lý tín hiệu và cơ chế phản hồi thời gian thực.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="cta-section" aria-labelledby="cta-title">
-        <div class="cta-inner reveal">
-          <p class="eyebrow">Stabily</p>
-          <h2 id="cta-title">Một thiết bị đeo nhỏ, <br>
-            một cảm giác kiểm soát lớn hơn.</h2>
-          <div class="cta-actions">
-            <a class="button button-primary" href="./buy.html">Đặt trước sản phẩm</a>
-            <a class="button button-ghost light" href="#top">Quay lại đầu trang</a>
-          </div>
-        </div>
+      <!-- CTA -->
+      <section class="final" aria-labelledby="final-title">
+        <h2 id="final-title" data-i18n="final.title">Cùng STABILY đi tiếp chặng đường kiểm chứng.</h2>
+        <p class="body" data-i18n="final.body">Đăng ký để nhận thông tin về các đợt thử nghiệm và phiên bản tiếp theo.</p>
+        <a class="btn btn-red" href="./buy.html" data-i18n="cta.early">Đăng ký Early Access</a>
       </section>
     </main>
 
+    <footer class="site-footer">
+      <div class="f-top">
+        <div class="f-brand">
+          <img src="./assets/branding/logo.webp" alt="STABILY" width="72" height="72" loading="lazy" />
+          <p>Stabilizing Lives, Empowering Independence.</p>
+        </div>
+        <nav aria-label="Liên kết cuối trang" data-i18n-aria-label="footer.nav">
+          <a href="#problem" data-i18n="nav.problem">Vấn đề</a>
+          <a href="#solution" data-i18n="nav.solution">Giải pháp</a>
+          <a href="#technology" data-i18n="nav.technology">Công nghệ</a>
+          <a href="#validation" data-i18n="nav.validation">Thử nghiệm</a>
+          <a href="#recognition" data-i18n="nav.recognition">Thành tựu</a>
+          <a href="#team" data-i18n="nav.team">Đội ngũ</a>
+          <a href="./buy.html">Early Access</a>
+        </nav>
+        <address>
+          <a href="https://stabily.io.vn">stabily.io.vn</a>
+          <a href="mailto:stabilyhealth@gmail.com">stabilyhealth@gmail.com</a>
+          <a href="tel:+84365675136">Hotline: 0365 675 136</a>
+        </address>
+      </div>
+      <p class="disclaimer" data-i18n="footer.disclaimer">STABILY đang trong quá trình nghiên cứu, phát triển và kiểm chứng, không thay thế tư vấn hoặc điều trị y tế.</p>
+      <p class="copy">© 2026 STABILY</p>
+    </footer>
+
+    <dialog class="lightbox" aria-label="Hình phóng to" data-i18n-aria-label="lb.label">
+      <button type="button" class="lb-close" aria-label="Đóng" data-i18n-aria-label="lb.close">×</button>
+      <img alt="" /><p></p>
+    </dialog>
+
+    <script src="./i18n.js"></script>
     <script src="./script.js"></script>
   </body>
 </html>
