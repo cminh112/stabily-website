@@ -182,8 +182,9 @@ if (form) {
       submit.disabled = true;
       say("form.sending");
       try {
-        const r = await fetch(endpoint, { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(preorder) });
-        if (!r.ok) throw new Error(r.status);
+        const r = await fetch(endpoint, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(preorder) });
+        const kq = await r.json();
+        if (!kq.ok) throw new Error(kq.error);
         say("form.sent", preorder.reference);
         form.reset();
         submit.disabled = false;
