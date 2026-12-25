@@ -3,198 +3,169 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Đặt trước Stabily - thiết bị đeo hỗ trợ ổn định chuyển động tay cho người mắc Parkinson và người gặp rối loạn run."
-    />
-    <title>Mua sản phẩm | Stabily</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <title data-i18n="meta.buy.title">Đăng ký Early Access | STABILY</title>
+    <meta name="description" data-i18n-content="meta.buy.desc" content="Đăng ký Early Access để nhận thông tin thử nghiệm và phiên bản tiếp theo của STABILY, thiết bị đeo đang được phát triển nhằm hỗ trợ giảm run tay." />
+    <link rel="canonical" href="https://stabily.io.vn/buy.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="STABILY" />
+    <meta property="og:url" content="https://stabily.io.vn/buy.html" />
+    <meta property="og:title" content="STABILY Early Access" />
+    <meta property="og:description" content="Thiết bị đeo đang được phát triển nhằm hỗ trợ giảm run tay không chủ ý, giữ chuyển động chủ động." />
+    <meta property="og:image" content="https://stabily.io.vn/assets/branding/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="vi_VN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#f4f4f2" />
+    <link rel="icon" href="./favicon.ico" sizes="48x48" />
+    <link rel="icon" href="./assets/branding/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./assets/branding/apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="preload" href="./assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/products/stabily-front.webp" as="image" />
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body class="buy-page">
-    <header class="site-header" data-elevated="false">
-      <a class="brand" href="./index.html#top" aria-label="Stabily home">
-        <span class="brand-mark">
-          <span class="brand-wave"></span>
-        </span>
-        <span>Stabily</span>
-      </a>
+    <a class="skip" href="#top" data-i18n="skip">Đến nội dung chính</a>
 
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav class="site-nav" id="site-nav" aria-label="Điều hướng chính">
-        <a href="./index.html#problem">Vấn đề</a>
-        <a href="./index.html#solution">Giải pháp</a>
-        <a href="./index.html#process">Quy trình</a>
-        <a href="./index.html#hardware">Công nghệ</a>
-        <a href="./index.html#market">Thị trường</a>
-        <a href="./index.html#founders">Founder</a>
-        <a class="nav-buy is-active" href="./buy.html">Mua sản phẩm</a>
-      </nav>
+    <header class="site-header">
+      <div class="nav-pill">
+        <a class="brand" href="./index.html" aria-label="STABILY">
+          <img src="./assets/branding/logo.webp" alt="" width="44" height="44" />
+          <span>Stabily</span>
+        </a>
+        <nav class="site-nav" id="site-nav" aria-label="Điều hướng chính" data-i18n-aria-label="nav.label">
+          <a href="./index.html#problem" data-i18n="nav.problem">Vấn đề</a>
+          <a href="./index.html#solution" data-i18n="nav.solution">Giải pháp</a>
+          <a href="./index.html#technology" data-i18n="nav.technology">Công nghệ</a>
+          <a href="./index.html#validation" data-i18n="nav.validation">Thử nghiệm</a>
+          <a href="./index.html#recognition" data-i18n="nav.recognition">Thành tựu</a>
+          <a href="./index.html#team" data-i18n="nav.team">Đội ngũ</a>
+          <a class="nav-cta" href="./buy.html" aria-current="page">Early Access</a>
+        </nav>
+        <div class="lang" role="group" aria-label="Ngôn ngữ" data-i18n-aria-label="lang.label">
+          <button type="button" data-lang="vi" aria-pressed="true" aria-label="Tiếng Việt">VI</button>
+          <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Mở hoặc đóng menu" data-i18n-aria-label="nav.toggle">
+          <span></span><span></span>
+        </button>
+      </div>
     </header>
 
     <main id="top">
-      <section class="purchase-hero section-pad" aria-labelledby="purchase-title">
-        <div class="purchase-copy reveal">
-          <p class="eyebrow">Early Access Pre-order</p>
-          <h1 id="purchase-title">Mua sản phẩm</h1>
-          <p>
-            Đặt trước Stabily để tham gia danh sách early adopters, nhận thông tin thử nghiệm
-            pilot và được đội ngũ liên hệ khi phiên bản user-ready sẵn sàng.
-          </p>
-          <div class="purchase-badges" aria-label="Thông tin nhanh">
-            <span>Giá dự kiến từ deck</span>
-            <span>Đặt trước không thu phí online</span>
-            <span>Ưu tiên nhóm pilot</span>
-          </div>
-        </div>
-
-        <aside class="price-card reveal" aria-label="Giá sản phẩm Stabily">
-          <img src="./stabily-front.png" alt="Thiết bị đeo Stabily" />
-          <div class="price-label">Stabily Early Access</div>
-          <div class="price">5.990.000 VNĐ</div>
-          <p>/ thiết bị</p>
-          <ul class="price-list">
-            <li>Thiết bị đeo ổn định chuyển động tay.</li>
-            <li>Hiệu chỉnh ban đầu theo mức run của người dùng.</li>
-            <li>Hỗ trợ theo dõi trải nghiệm trong giai đoạn pilot.</li>
+      <section class="buy-hero" aria-labelledby="buy-title">
+        <div class="buy-copy">
+          <p class="cap"><span>Early Access</span></p>
+          <h1 id="buy-title" data-i18n="buy.title">Đăng ký trải nghiệm sớm cùng <em>STABILY.</em></h1>
+          <p class="lead" data-i18n="buy.lead">Tham gia danh sách Early Access để nhận thông tin về các đợt thử nghiệm và được đội ngũ liên hệ khi có phiên bản phù hợp.</p>
+          <ul class="plain">
+            <li data-i18n="buy.p1">Đăng ký miễn phí, không thanh toán trực tuyến</li>
+            <li data-i18n="buy.p2">Ưu tiên thông tin về nhóm thử nghiệm</li>
           </ul>
-          <a class="button button-primary" href="#preorder">Đặt trước ngay</a>
+        </div>
+        <aside class="product-card" aria-label="Thông tin sản phẩm" data-i18n-aria-label="buy.card">
+          <div class="pc-img"><img src="./assets/products/stabily-front.webp" width="704" height="801" alt="Mặt trước thiết bị STABILY với màn hình tròn hiển thị trạng thái ACTIVE" data-i18n-alt="alt.front" /></div>
+          <div class="pc-info">
+            <h2>STABILY</h2>
+            <p class="pc-label" data-i18n="buy.priceLabel">Giá niêm yết dự kiến</p>
+            <p class="price" data-i18n="buy.price">5.200.000 VNĐ</p>
+            <p class="note" data-i18n="buy.priceNote">Giá mục tiêu cho một thiết bị, có thể thay đổi. Sản phẩm đang được phát triển và kiểm chứng, chưa mở bán.</p>
+            <a class="btn btn-red" href="#preorder" data-i18n="cta.early">Đăng ký Early Access</a>
+          </div>
         </aside>
       </section>
 
-      <section class="preorder-section section-pad" id="preorder" aria-labelledby="preorder-title">
-        <div class="preorder-panel reveal">
-          <div class="form-heading">
-            <div class="section-kicker">Pre-order form</div>
-            <h2 id="preorder-title">Đăng ký giữ suất trải nghiệm Stabily.</h2>
-            <p>
-              Điền thông tin liên hệ để đội ngũ Stabily xác nhận nhu cầu, tư vấn mức phù hợp
-              và cập nhật lịch mở bán/thử nghiệm.
-            </p>
-          </div>
-
-          <form class="preorder-form" action="#" method="post">
+      <section class="buy-form" id="preorder" aria-labelledby="form-title">
+        <div class="form-main">
+          <h2 id="form-title" data-i18n="form.title">Thông tin đăng ký</h2>
+          <p class="body" data-i18n="form.body">Các mục có dấu * là bắt buộc.</p>
+          <!-- data-endpoint: để trống = soạn email gửi về stabilyhealth@gmail.com. Có backend thì điền URL nhận JSON (POST). -->
+          <form class="preorder-form" action="#" method="post" novalidate data-endpoint="">
             <div class="form-grid">
-              <label>
-                Họ và tên
-                <input name="name" type="text" autocomplete="name" placeholder="Nguyễn Văn A" required />
-              </label>
-
-              <label>
-                Email
-                <input name="email" type="email" autocomplete="email" placeholder="ban@example.com" required />
-              </label>
-
-              <label>
-                Số điện thoại
-                <input
-                  name="phone"
-                  type="tel"
-                  autocomplete="tel"
-                  placeholder="090..."
-                  pattern="[0-9+()\\s-]{8,}"
-                  required
-                />
-              </label>
-
-              <label>
-                Tỉnh/Thành phố
-                <input name="city" type="text" autocomplete="address-level1" placeholder="TP.HCM, Hà Nội..." />
-              </label>
-
-              <label>
-                Bạn đặt cho ai?
-                <select name="buyerType" required>
-                  <option value="">Chọn một mục</option>
-                  <option>Cho bản thân</option>
-                  <option>Cho người thân</option>
-                  <option>Cho phòng khám / trung tâm phục hồi</option>
-                  <option>Quan tâm với vai trò đối tác</option>
-                </select>
-              </label>
-
-              <label>
-                Mức run hiện tại
-                <select name="tremorLevel" required>
-                  <option value="">Chọn mức độ</option>
-                  <option>Nhẹ - thỉnh thoảng ảnh hưởng thao tác</option>
-                  <option>Trung bình - ảnh hưởng sinh hoạt hằng ngày</option>
-                  <option>Nặng - cần người hỗ trợ thường xuyên</option>
-                  <option>Chưa rõ, cần tư vấn thêm</option>
-                </select>
-              </label>
-
-              <label>
-                Số lượng
-                <select name="quantity" required>
-                  <option>1 thiết bị</option>
-                  <option>2 thiết bị</option>
-                  <option>3-5 thiết bị</option>
-                  <option>Trên 5 thiết bị</option>
-                </select>
-              </label>
-
-              <label>
-                Thời điểm mong muốn
-                <select name="timeline">
-                  <option>Ngay khi mở pilot</option>
-                  <option>Trong 3-6 tháng tới</option>
-                  <option>Chỉ muốn nhận thông tin trước</option>
-                </select>
-              </label>
+              <label for="f-name"><span data-i18n="form.name">Họ và tên *</span><input id="f-name" name="name" type="text" autocomplete="name" required /></label>
+              <label for="f-email"><span>Email *</span><input id="f-email" name="email" type="email" autocomplete="email" required /></label>
+              <label for="f-phone"><span data-i18n="form.phone">Số điện thoại *</span><input id="f-phone" name="phone" type="tel" autocomplete="tel" pattern="[0-9+\(\)\s\-]{8,}" required /></label>
+              <label for="f-city"><span data-i18n="form.city">Tỉnh/Thành phố</span><input id="f-city" name="city" type="text" autocomplete="address-level1" /></label>
+              <label for="f-buyer"><span data-i18n="form.buyer">Bạn đăng ký cho ai? *</span>
+                <select id="f-buyer" name="buyerType" required>
+                  <option value="" data-i18n="form.choose">Chọn một mục</option>
+                  <option value="Cho bản thân" data-i18n="form.b1">Cho bản thân</option>
+                  <option value="Cho người thân" data-i18n="form.b2">Cho người thân</option>
+                  <option value="Cho phòng khám / trung tâm phục hồi" data-i18n="form.b3">Cho phòng khám / trung tâm phục hồi</option>
+                  <option value="Quan tâm với vai trò đối tác" data-i18n="form.b4">Quan tâm với vai trò đối tác</option>
+                </select></label>
+              <label for="f-tremor"><span data-i18n="form.tremor">Mức run hiện tại *</span>
+                <select id="f-tremor" name="tremorLevel" required>
+                  <option value="" data-i18n="form.choose">Chọn một mục</option>
+                  <option value="Nhẹ - thỉnh thoảng ảnh hưởng thao tác" data-i18n="form.t1">Nhẹ: thỉnh thoảng ảnh hưởng thao tác</option>
+                  <option value="Trung bình - ảnh hưởng sinh hoạt hằng ngày" data-i18n="form.t2">Trung bình: ảnh hưởng sinh hoạt hằng ngày</option>
+                  <option value="Nặng - cần người hỗ trợ thường xuyên" data-i18n="form.t3">Nặng: cần người hỗ trợ thường xuyên</option>
+                  <option value="Chưa rõ, cần tư vấn thêm" data-i18n="form.t4">Chưa rõ, cần tư vấn thêm</option>
+                </select></label>
+              <label for="f-qty"><span data-i18n="form.qty">Số lượng quan tâm</span>
+                <select id="f-qty" name="quantity" required>
+                  <option value="1 thiết bị" data-i18n="form.q1">1 thiết bị</option>
+                  <option value="2 thiết bị" data-i18n="form.q2">2 thiết bị</option>
+                  <option value="3-5 thiết bị" data-i18n="form.q3">3–5 thiết bị</option>
+                  <option value="Trên 5 thiết bị" data-i18n="form.q4">Trên 5 thiết bị</option>
+                </select></label>
+              <label for="f-time"><span data-i18n="form.time">Thời điểm mong muốn</span>
+                <select id="f-time" name="timeline">
+                  <option value="Ngay khi mở pilot" data-i18n="form.m1">Ngay khi mở đợt thử nghiệm</option>
+                  <option value="Trong 3-6 tháng tới" data-i18n="form.m2">Trong 3–6 tháng tới</option>
+                  <option value="Chỉ muốn nhận thông tin trước" data-i18n="form.m3">Chỉ muốn nhận thông tin trước</option>
+                </select></label>
             </div>
-
-            <label class="full-field">
-              Ghi chú thêm
-              <textarea
-                name="message"
-                rows="5"
-                placeholder="Ví dụ: người dùng bị run khi viết, khi cầm ly nước, cần tư vấn kích cỡ..."
-              ></textarea>
-            </label>
-
-            <label class="consent-field">
-              <input type="checkbox" name="consent" required />
-              <span>Tôi đồng ý để Stabily liên hệ qua email hoặc số điện thoại đã cung cấp.</span>
-            </label>
-
-            <button class="button button-primary" type="submit">Gửi thông tin đặt trước</button>
+            <label for="f-msg"><span data-i18n="form.msg">Ghi chú thêm</span><textarea id="f-msg" name="message" rows="4" placeholder="Ví dụ: run khi viết hoặc khi cầm ly nước" data-i18n-placeholder="form.msgPh"></textarea></label>
+            <label class="consent" for="f-consent"><input id="f-consent" type="checkbox" name="consent" required /><span data-i18n="form.consent">Tôi đồng ý để STABILY sử dụng thông tin trên, gồm cả mức run, để liên hệ với tôi về chương trình Early Access. *</span></label>
+            <button class="btn btn-red" type="submit" data-i18n="cta.early">Đăng ký Early Access</button>
             <p class="form-status" role="status" aria-live="polite"></p>
+            <div class="form-fallback" hidden>
+              <button class="btn btn-line" type="button" data-copy data-i18n="form.copy">Sao chép nội dung đăng ký</button>
+              <a class="btn btn-line" data-mail href="mailto:stabilyhealth@gmail.com" data-i18n="form.reopen">Mở lại email</a>
+            </div>
           </form>
         </div>
-
-        <aside class="preorder-aside reveal">
-          <h3>Quy trình sau khi đặt trước</h3>
-          <ol class="timeline-list">
-            <li>
-              <span>01</span>
-              Đội ngũ xác nhận thông tin liên hệ và nhu cầu sử dụng.
-            </li>
-            <li>
-              <span>02</span>
-              Tư vấn mức phù hợp, kích cỡ đeo và điều kiện tham gia pilot.
-            </li>
-            <li>
-              <span>03</span>
-              Gửi thông báo khi lô thử nghiệm hoặc mở bán sẵn sàng.
-            </li>
+        <aside class="form-side">
+          <h2 data-i18n="after.title">Sau khi đăng ký</h2>
+          <ol>
+            <li data-i18n="after.1">Đội ngũ xác nhận thông tin liên hệ và nhu cầu sử dụng.</li>
+            <li data-i18n="after.2">Trao đổi về mức phù hợp và điều kiện tham gia thử nghiệm.</li>
+            <li data-i18n="after.3">Thông báo khi có đợt thử nghiệm hoặc phiên bản tiếp theo.</li>
           </ol>
-          <p class="soft-note">
-            Stabily là thiết bị hỗ trợ ổn định chuyển động, không thay thế tư vấn hoặc điều trị y khoa.
-          </p>
+          <p class="note" data-i18n="after.note">STABILY là thiết bị hỗ trợ ổn định chuyển động đang được nghiên cứu, không thay thế tư vấn hoặc điều trị y khoa.</p>
         </aside>
       </section>
     </main>
 
+    <footer class="site-footer">
+      <div class="f-top">
+        <div class="f-brand">
+          <img src="./assets/branding/logo.webp" alt="STABILY" width="72" height="72" loading="lazy" />
+          <p>Stabilizing Lives, Empowering Independence.</p>
+        </div>
+        <nav aria-label="Liên kết cuối trang" data-i18n-aria-label="footer.nav">
+          <a href="./index.html#problem" data-i18n="nav.problem">Vấn đề</a>
+          <a href="./index.html#solution" data-i18n="nav.solution">Giải pháp</a>
+          <a href="./index.html#technology" data-i18n="nav.technology">Công nghệ</a>
+          <a href="./index.html#validation" data-i18n="nav.validation">Thử nghiệm</a>
+          <a href="./index.html#recognition" data-i18n="nav.recognition">Thành tựu</a>
+          <a href="./index.html#team" data-i18n="nav.team">Đội ngũ</a>
+          <a href="./buy.html">Early Access</a>
+        </nav>
+        <address>
+          <a href="https://stabily.io.vn">stabily.io.vn</a>
+          <a href="mailto:stabilyhealth@gmail.com">stabilyhealth@gmail.com</a>
+          <a href="tel:+84365675136">Hotline: 0365 675 136</a>
+        </address>
+      </div>
+      <p class="disclaimer" data-i18n="footer.disclaimer">STABILY đang trong quá trình nghiên cứu, phát triển và kiểm chứng, không thay thế tư vấn hoặc điều trị y tế.</p>
+      <p class="copy">© 2026 STABILY</p>
+    </footer>
+
+    <script src="./i18n.js"></script>
     <script src="./script.js"></script>
   </body>
 </html>
